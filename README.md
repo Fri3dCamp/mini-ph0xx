@@ -22,3 +22,7 @@ Deze repository bevat
 Gebruik, copieer, verspreid!
 
 ![Mini-Ph0xx SMD](media/Mini-Ph0xx_SMD.jpg)
+
+## Mini-Ph0xx (EN)
+
+Design files for the small solder kit badge that taught 1000 people to solder at Maker Faire Gent 2019. Wim Van Gool and Toon Vandeputte designed it as the little brother of the Fri3d Camp 2018 badge. A coin cell lights up its two eyes. Revision 01 is the basic version and comes as a through-hole or an SMD kit. The Altium files are in [`design`](design), the production files in [`output`](output) and the manual in [`Handleiding`](Handleiding).
